@@ -24,7 +24,7 @@ You need Python 3.8 or newer. Nothing else needs to be installed.
 4. Pick two algorithms and a list type, then press Start race.
 
 ## How it works
-Each sorting algorithm is written as a Python generator, which pauses after every comparison or swap. The app takes one step from each algorithm at a time and redraws the bars, which creates the animation.
+Each sorting method is written as a Python generator, which pauses after every comparison or swap. The app takes one step from each algorithm at a time and recreates the bars, which creates the animation.
 
 ## Lessons Learned
 Some things I learned include the abstract thinking required to properly use the many different sorting algorithms, and the different speeds of each method, like how each method is good in its own way. I also learned how Python generators can pause a function, and how to use Tkinter to make buttons and sliders.
@@ -36,4 +36,4 @@ While looking into all these sorting methods, I came across other ones such as h
 For me, it was sort of difficult to visualize the process myself, and this app really allows me to easily watch how each method works, and it is much easier to actually watch why some algorithms are faster than memorizing Big-O. That both sorting methods in the race actually use the same list for a fair comparison. Actually finalizing the culmination of my hard work and seeing the game on screen fully functional.
 
 ## AI Use
-I used claude to assist in picking an option(i created a list of different games and it randomly picked one that it deemed manageable), as well as it assisted in the cleaning up and formatting of my code making sure not to change anything actually written by me but just so whoever is marking it has an easier time, assisted in my use of tkinter as in when needing to create a slider it assisted as such. 
+I used claude to assist in picking an option(i created a list of different games and it randomly picked one that it deemed manageable), as well as it assisted in the cleaning up and formatting of my code making sure not to change anything actually written by me but just so whoever is marking it has an easier time, assisted in my use of tkinter as in when needing to create a slider it assisted as such. Also in my README file ai assisted me with the items need for the installation and the how to run.
