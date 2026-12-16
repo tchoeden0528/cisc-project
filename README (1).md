@@ -18,7 +18,7 @@ This is an interactive game where, given a list, two different sorting methods c
 You need Python 3.8 or newer. Nothing else needs to be installed.
 
 ## How to run
-1. Download or clone this repository: https://github.com/tchoeden0528/project
+1. Download or clone this repository: [https://github.com/tchoeden0528/project](https://github.com/tchoeden0528/cisc-project/blob/main/README%20(1).md)
 2. Open a terminal in the project folder.
 3. Run: `python sort_race.py`
 4. Pick two algorithms and a list type, then press Start race.
